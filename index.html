@@ -100,6 +100,14 @@ h2{font-size:clamp(32px,4.5vw,44px);letter-spacing:-.02em;line-height:1.05}
 .statement{font-family:var(--disp);font-weight:500;font-size:clamp(22px,2.6vw,30px);line-height:1.35;max-width:880px;color:var(--ink)}
 .statement em{font-style:normal;color:var(--peach)}
 
+.open{padding:32px;border-radius:32px;background:rgba(142,230,207,.1);border:1px solid rgba(142,230,207,.25);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.open .l{display:flex;flex-direction:column;gap:10px;flex:1 1 300px}
+.open .st{display:inline-flex;align-items:center;gap:10px;color:var(--mint);font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.open .st i{width:10px;height:10px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(142,230,207,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(142,230,207,0)}100%{box-shadow:0 0 0 0 rgba(142,230,207,0)}}
+.open h3{font-size:clamp(26px,3.2vw,34px);letter-spacing:-.02em;line-height:1.1}
+.open .roles{display:flex;flex-wrap:wrap;gap:10px}
+.open .roles span{padding:12px 18px;border-radius:999px;background:var(--mint);color:#12332B;font-weight:600;font-size:15px}
 .contact{padding:40px 32px;border-radius:32px;background:var(--peach);color:var(--bg);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
 .contact h2{font-size:clamp(30px,4vw,44px)}
 .contact .links{display:flex;flex-wrap:wrap;gap:10px}
@@ -131,7 +139,6 @@ footer{font-size:14px;color:var(--dim);display:flex;flex-wrap:wrap;justify-conte
 
 <header>
 <div class="hero">
-<div class="badge"><i></i>Open to fellowships, DevRel &amp; agent engineering roles</div>
 <h1>Soft on the eyes.<br><span>Hard on shipping.</span></h1>
 <p class="lede">I’m Favour, but everyone calls me Syke. I build AI agents, DeFi primitives and consumer crypto from Lagos. I mostly work solo, at hackathon speed, and I take projects all the way to mainnet. I’m also a new graduate in Environmental Management and Toxicology.</p>
 <div class="btns">
@@ -274,6 +281,14 @@ footer{font-size:14px;color:var(--dim);display:flex;flex-wrap:wrap;justify-conte
 </div>
 </div>
 </section>
+
+<div class="open">
+<div class="l">
+<span class="st"><i></i>Available now</span>
+<h3>Open to new roles and programmes.</h3>
+</div>
+<div class="roles"><span>Fellowships</span><span>DevRel</span><span>Agent engineering</span></div>
+</div>
 
 <section id="contact" class="contact">
 <h2>Let’s build something<br>that lasts.</h2>
