@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syke — Favour Chibuikem Ezeoke</title>
+<meta name="description" content="Favour 'Syke' Ezeoke — builder from Lagos shipping AI agents, DeFi primitives and consumer crypto.">
+<meta property="og:title" content="Syke — Soft on the eyes. Hard on shipping.">
+<meta property="og:description" content="AI agents, DeFi primitives and consumer crypto, built in Lagos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#24142B;--ink:#F6E9DF;--muted:#D9C6D8;--dim:#B8A3B6;--peach:#FFB37C;--mint:#8EE6CF;--plum:#3A2242;--disp:'Bricolage Grotesque',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--peach)}a:hover{color:var(--ink)}
+h1,h2,h3{font-family:var(--disp);font-weight:800;margin:0}
+p{margin:0}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,-30px) scale(1.12)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.page{position:relative;overflow:hidden;min-height:100vh}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:drift 14s ease-in-out infinite;pointer-events:none}
+.wrap{position:relative;max-width:1160px;margin:0 auto;padding:28px 24px 64px;display:flex;flex-direction:column;gap:96px}
+
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:12px;z-index:5}
+.logo{font-family:var(--disp);font-weight:800;font-size:24px;color:var(--ink);text-decoration:none}
+.pills{display:flex;flex-wrap:wrap;gap:4px;padding:6px;background:rgba(36,20,43,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(246,233,223,.08);border-radius:999px;font-size:15px;font-weight:500}
+.pills a{padding:10px 16px;border-radius:999px;color:var(--ink);text-decoration:none;transition:background .2s}
+.pills a:hover{background:rgba(246,233,223,.1)}
+.pills a.cta{background:var(--ink);color:var(--bg)}
+
+header{display:flex;flex-wrap:wrap;align-items:center;gap:40px;min-height:62vh}
+.hero{flex:999 1 540px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.badge{display:inline-flex;align-self:flex-start;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:rgba(142,230,207,.14);color:var(--mint);font-size:14px;font-weight:600}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--mint)}
+h1{font-size:clamp(44px,7vw,92px);line-height:.95;letter-spacing:-.035em}
+h1 span{color:var(--peach)}
+.lede{max-width:560px;font-size:19px;line-height:1.65;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:14px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.p{background:var(--peach);color:var(--bg)}.btn.p:hover{background:var(--ink)}
+.btn.g{background:rgba(246,233,223,.08);color:var(--ink)}.btn.g:hover{background:rgba(246,233,223,.16)}
+.medal{flex:1 1 260px;display:flex;justify-content:center;animation:bob 5s ease-in-out infinite}
+.ring{position:relative;width:240px;height:240px}
+.ring svg{position:absolute;inset:0;width:240px;height:240px;animation:spin 18s linear infinite;transform-origin:50% 50%}
+.ring .core{position:absolute;inset:58px;border-radius:50%;background:var(--peach);color:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.core b{font-family:var(--disp);font-weight:800;font-size:34px;line-height:1}
+.core small{font-size:12px;font-weight:600;margin-top:4px}
+
+section{display:flex;flex-direction:column;gap:28px;scroll-margin-top:90px}
+.kicker{color:var(--mint);font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+h2{font-size:clamp(32px,4.5vw,44px);letter-spacing:-.02em;line-height:1.05}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{min-height:260px;padding:28px;border-radius:32px;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;gap:20px;animation:fadeup .9s cubic-bezier(.2,.8,.2,1) both;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.card:hover{transform:translateY(-6px) rotate(-.6deg)}
+.card .top{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600}
+.card .body{display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:32px;letter-spacing:-.02em;line-height:1.02}
+.card p{font-size:15px;line-height:1.55}
+.wide{grid-column:span 2;min-height:290px;padding:32px}
+.wide h3{font-size:clamp(34px,4vw,48px);letter-spacing:-.03em;line-height:1}
+.wide p{max-width:580px;font-size:16px}
+@media (max-width:720px){.wide{grid-column:auto}}
+.peach{background:var(--peach);color:var(--bg)}.peach p{color:#4A2B3A}
+.mint{background:var(--mint);color:#12332B}.mint p{color:#1F4A3F}
+.plum{background:var(--plum);color:var(--ink)}.plum p{color:var(--muted)}
+.cream{background:var(--ink);color:var(--bg)}.cream p{color:#5A3B4C}.cream .top{color:#7A3E5C}
+.tag-p{color:var(--peach)}.tag-m{color:var(--mint)}
+
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.panel{padding:32px;border-radius:32px;background:rgba(246,233,223,.06);display:flex;flex-direction:column;gap:16px}
+.degree{background:linear-gradient(140deg,rgba(255,179,124,.22),rgba(123,79,160,.18));grid-column:span 2;position:relative;overflow:hidden}
+@media (max-width:720px){.degree{grid-column:auto}}
+.degree h3{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.02em;line-height:1.05}
+.degree .school{font-size:18px;color:var(--ink);font-weight:500}
+.degree .meta{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:8px 14px;border-radius:999px;background:rgba(246,233,223,.1);font-size:13px;font-weight:600}
+.chip.new{background:var(--mint);color:#12332B}
+.cap{position:absolute;right:24px;top:20px;font-size:56px;opacity:.9}
+.list{display:flex;flex-direction:column;gap:14px;margin:0;padding:0;list-style:none}
+.list li{display:flex;flex-direction:column;gap:2px;padding-bottom:14px;border-bottom:1px solid rgba(246,233,223,.08)}
+.list li:last-child{border-bottom:0;padding-bottom:0}
+.list b{font-weight:600;font-size:16px}
+.list span{font-size:14px;color:var(--dim)}
+.panel h4{margin:0;color:var(--mint);font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.panel p{font-size:16px;line-height:1.65;color:var(--muted)}
+
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.step{padding:28px;border-radius:28px;background:rgba(246,233,223,.06);display:flex;flex-direction:column;gap:12px;border:1px solid rgba(246,233,223,.06)}
+.step .n{font-family:var(--disp);font-weight:800;font-size:44px;line-height:1;color:var(--peach)}
+.step:nth-child(2) .n{color:var(--mint)}
+.step:nth-child(3) .n{color:#C9A2E8}
+.step h3{font-size:24px;letter-spacing:-.01em}
+.step p{font-size:15px;line-height:1.6;color:var(--muted)}
+.statement{font-family:var(--disp);font-weight:500;font-size:clamp(22px,2.6vw,30px);line-height:1.35;max-width:880px;color:var(--ink)}
+.statement em{font-style:normal;color:var(--peach)}
+
+.contact{padding:40px 32px;border-radius:32px;background:var(--peach);color:var(--bg);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.contact h2{font-size:clamp(30px,4vw,44px)}
+.contact .links{display:flex;flex-wrap:wrap;gap:10px}
+.contact a{padding:13px 20px;border-radius:999px;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.contact a:hover{background:#3A2242}
+footer{font-size:14px;color:var(--dim);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (max-width:560px){.cap{display:none}.wrap{gap:72px;padding:20px 18px 48px}.pills a{padding:9px 12px;font-size:14px}.card{padding:24px}.panel{padding:26px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="page" id="top">
+<div class="blob" aria-hidden="true" style="width:420px;height:420px;background:#FF8A5B;top:-120px;right:-80px"></div>
+<div class="blob" aria-hidden="true" style="width:360px;height:360px;background:#4FBFA5;top:620px;left:-140px;animation-delay:-5s"></div>
+<div class="blob" aria-hidden="true" style="width:300px;height:300px;background:#7B4FA0;top:1500px;right:8%;animation-delay:-9s"></div>
+<div class="blob" aria-hidden="true" style="width:340px;height:340px;background:#FF8A5B;top:2500px;left:-100px;animation-delay:-3s;opacity:.35"></div>
+
+<div class="wrap">
+
+<nav>
+<a class="logo" href="#top">syke</a>
+<div class="pills">
+<a href="#work">Work</a>
+<a href="#education">Education</a>
+<a href="#next">Next</a>
+<a class="cta" href="#contact">Say hi</a>
+</div>
+</nav>
+
+<header>
+<div class="hero">
+<div class="badge"><i></i>Open to fellowships, DevRel &amp; agent engineering roles</div>
+<h1>Soft on the eyes.<br><span>Hard on shipping.</span></h1>
+<p class="lede">I’m Favour, but everyone calls me Syke. I build AI agents, DeFi primitives and consumer crypto from Lagos. I mostly work solo, at hackathon speed, and I take projects all the way to mainnet. I’m also a new graduate in Environmental Management and Toxicology.</p>
+<div class="btns">
+<a class="btn p" href="#work">See the work</a>
+<a class="btn g" href="https://github.com/davieslennox0">GitHub ↗</a>
+</div>
+</div>
+<div class="medal">
+<div class="ring">
+<svg viewBox="0 0 240 240" aria-hidden="true">
+<defs><path id="ring" d="M120,120 m-96,0 a96,96 0 1,1 192,0 a96,96 0 1,1 -192,0"/></defs>
+<text fill="#FFB37C" style="font-family:'Inter',sans-serif;font-size:15px;font-weight:600;letter-spacing:4px"><textPath href="#ring">BUILT IN LAGOS · SHIPPED ONCHAIN · BUILT IN LAGOS · </textPath></text>
+</svg>
+<div class="core"><b>3rd</b><small>BuildX AI Season</small></div>
+</div>
+</div>
+</header>
+
+<section id="work">
+<span class="kicker">Work</span>
+<h2>Things I’ve made</h2>
+<div class="grid">
+
+<a class="card wide mint" href="https://bizpal.duckdns.org">
+<div class="top"><span>Merchant Agent · Celo + MiniPay</span><span>↗</span></div>
+<div class="body">
+<h3>Get paid without<br>chasing anyone.</h3>
+<p>An AI agent for small merchants. It creates invoices, follows up with customers about unpaid ones, accepts MiniPay payments, pays suppliers and tracks profit. It began as a WhatsApp agent, and I moved it into a MiniPay mini-app after testing. It’s live and has handled real transactions.</p>
+</div>
+</a>
+
+<a class="card plum" href="https://github.com/davieslennox0/intentlock" style="animation-delay:.08s">
+<div class="top tag-m"><span>Intentlock · AI safety</span><span>↗</span></div>
+<div class="body">
+<h3>Agents that don’t get talked into it.</h3>
+<p>Fine-tuned Tiny Aya (3.35B) with LoRA to resist prompt injection. The work includes a 1,099-scenario attack dataset, a guard model and interpretability analysis.</p>
+</div>
+</a>
+
+<a class="card wide peach" href="https://dex.getsarf.xyz" style="animation-delay:.12s">
+<div class="top"><span>Sarf · X Layer + 6 chains</span><span>↗</span></div>
+<div class="body">
+<h3>Any RWA. Any chain.<br>One swap.</h3>
+<p>Sarf started as an MCP trading agent for tokenized stocks and became a cross-chain RWA DEX, bridged with Circle CCTP. It placed 3rd at BuildX AI Season.</p>
+</div>
+</a>
+
+<a class="card mint" href="https://forgeout.xyz" style="animation-delay:.16s;background:#C9A2E8;color:#2A1238">
+<div class="top"><span>Forgeout · X Layer</span><span>↗</span></div>
+<div class="body">
+<h3>Smaller circuits, proven.</h3>
+<p style="color:#3E2150">Gate-count optimizer for TapeOut with equivalence proofs, onchain attestation and Sky130 export.</p>
+</div>
+</a>
+
+<a class="card plum" href="https://fadeapp.xyz" style="animation-delay:.2s">
+<div class="top tag-p"><span>Fade · consumer</span><span>↗</span></div>
+<div class="body">
+<h3>Copy it or fade it.</h3>
+<p>Social trading inside the group chat. It makes shareable Polymarket trade cards, and perps on Sui are next.</p>
+</div>
+</a>
+
+<a class="card plum" href="https://nandout.xyz" style="animation-delay:.24s">
+<div class="top tag-m"><span>Nandout · mainnet</span><span>↗</span></div>
+<div class="body">
+<h3>Launches that filter themselves.</h3>
+<p>Circuit-based launch filters and revenue-gated creator vesting on X Layer.</p>
+</div>
+</a>
+
+<a class="card cream" href="https://sentrafi.xyz" style="animation-delay:.28s">
+<div class="top"><span>SentraFi · co-founder</span><span>↗</span></div>
+<div class="body">
+<h3>Savings, but onchain.</h3>
+<p>A Web3 savings and staking platform on Sui, live.</p>
+</div>
+</a>
+
+</div>
+</section>
+
+<section id="education">
+<span class="kicker">Education</span>
+<h2>Trained in science.<br>Self-taught in software.</h2>
+<div class="edu">
+
+<div class="panel degree">
+<span class="cap" aria-hidden="true">🎓</span>
+<div class="meta"><span class="chip new">Convocated · Dec 2026</span><span class="chip">2018 – 2025</span></div>
+<h3>B.EMT, Environmental Management<br>&amp; Toxicology</h3>
+<p class="school">Michael Okpara University of Agriculture, Umudike</p>
+<p>My degree trained me to think in systems: how harm moves through them, how to measure it and how to reduce it. I approach software the same way, and I learned to build alongside my studies.</p>
+</div>
+
+<div class="panel">
+<h4>Certifications</h4>
+<ul class="list">
+<li><b>Product Management</b><span>Utiva × Binance Academy / Charity · 2023</span></li>
+<li><b>Product Design</b><span>Polygon Africa Bootcamp · 2022</span></li>
+<li><b>Future Fit</b><span>Misk Global Forum × Fullbridge · 2019</span></li>
+</ul>
+</div>
+
+<div class="panel">
+<h4>Service</h4>
+<ul class="list">
+<li><b>Volunteer Media Officer</b><span>Nigerian Red Cross Society · MOUAU Detachment · Ongoing</span></li>
+</ul>
+<p>The Red Cross showed me how much good work runs on WhatsApp groups, paper forms and people’s spare hours.</p>
+</div>
+
+<div class="panel">
+<h4>How I work</h4>
+<p>I build one codebase for several hackathon tracks and finish with a real product. I do the design, contracts, frontend and launch thread myself.</p>
+</div>
+
+</div>
+</section>
+
+<section id="next">
+<span class="kicker">What I intend to do</span>
+<h2>Build for the people software skips.</h2>
+<p class="statement">Most of what I’ve built is for <em>market traders, small merchants and mobile-first users on slow data</em>. Next, I want to bring the same speed to organisations where the stakes are people, not markets.</p>
+<div class="next">
+<div class="step">
+<span class="n">01</span>
+<h3>AI for nonprofits</h3>
+<p>Turn the paper forms, spreadsheets and WhatsApp threads that mission-driven teams rely on into tools that keep working after I leave.</p>
+</div>
+<div class="step">
+<span class="n">02</span>
+<h3>Agents people can trust</h3>
+<p>Every agent I ship keeps a visible record of what it did and is tested against misuse, especially when it handles money or personal data.</p>
+</div>
+<div class="step">
+<span class="n">03</span>
+<h3>Learn from experts</h3>
+<p>I want to work with people who know the field, so the tools fit real constraints instead of hackathon demos.</p>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Let’s build something<br>that lasts.</h2>
+<div class="links">
+<a href="https://x.com/Syke0x">X · @Syke0x</a>
+<a href="https://github.com/davieslennox0">GitHub</a>
+</div>
+</section>
+
+<footer><span>© 2026 Favour Chibuikem Ezeoke</span><span>Built in Lagos</span></footer>
+</div>
+</div>
+</body>
+</html>
